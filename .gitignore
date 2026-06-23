@@ -1,7 +1,11 @@
 .next
+.netlify
 node_modules
 .pnpm-store
 .env
 .env.local
 *.log
 *.swp
+
+# Local Netlify folder
+.netlify

@@ -117,14 +117,14 @@ export default function Home() {
       <section className="heroBand" aria-label="AI 健康问诊">
         <div className="heroCopy">
           <p className="eyebrow">AI Health Consult</p>
-          <h1>安心问诊 AI</h1>
+          <h1>阿康健康问诊AI</h1>
           <p>
-            直接描述你的不舒服，也可以上传图片，AI 会帮你梳理风险、下一步处理和就医时机。
+            直接描述你的不舒服，也可以上传图片，阿康会帮你梳理风险、下一步处理和就医时机。
           </p>
         </div>
         <div className="heroPanel" aria-label="安全提醒">
           <strong>紧急情况请立即就医</strong>
-          <span>胸痛、呼吸困难、意识异常、大出血、严重过敏、卒中样症状等不要等待 AI 回复。</span>
+          <span>胸痛、呼吸困难、意识异常、大出血、严重过敏、卒中样症状等不要等待阿康回复。</span>
         </div>
       </section>
 
@@ -132,7 +132,7 @@ export default function Home() {
         <section className="chatPanel" aria-label="问诊对话">
           <div className="chatTopbar">
             <div>
-              <h2>问医生助手</h2>
+              <h2>阿康</h2>
               <p>直接提问即可。回答仅供健康科普和就医决策参考，不能替代医生诊断。</p>
             </div>
             <span className="statusPill">{loading ? "分析中" : "在线"}</span>
@@ -156,7 +156,7 @@ export default function Home() {
             ) : (
               messages.map((message, index) => (
                 <article className={`message ${message.role}`} key={`${message.role}-${index}`}>
-                  <span>{message.role === "user" ? "我" : "AI"}</span>
+                  <span>{message.role === "user" ? "我" : "阿康"}</span>
                   <div className="messageBody">
                     {message.image && (
                       <img
@@ -172,7 +172,7 @@ export default function Home() {
             )}
             {loading && (
               <article className="message assistant">
-                <span>AI</span>
+                <span>阿康</span>
                 <div className="messageBody">
                   <p>正在结合你的问诊信息梳理建议...</p>
                 </div>
